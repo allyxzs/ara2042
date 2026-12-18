@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "Inbox Triage",
+      "automation": 78,
+      "checkpoints": 85,
+      "tool_safety": 90,
+      "complexity": 44
+    },
+    {
+      "name": "Repo Publisher",
+      "automation": 66,
+      "checkpoints": 92,
+      "tool_safety": 74,
+      "complexity": 61
+    },
+    {
+      "name": "Research Sweep",
+      "automation": 84,
+      "checkpoints": 58,
+      "tool_safety": 69,
+      "complexity": 72
+    }
+  ]
+}
