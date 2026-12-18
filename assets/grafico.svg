@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="760" height="340" fill="#07090f"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#f3f6fb">ARA 2042 · AI Agent Workflow Designer — demo scores</text>
+<text x="24" y="72" font-size="15" fill="#e5ebf5">Inbox Triage</text><rect x="230" y="56" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="56" width="346" height="20" rx="6" fill="#2dd4bf"/><text x="682" y="72" font-size="15" font-weight="bold" fill="#2dd4bf">78.7</text>
+<text x="24" y="116" font-size="15" fill="#e5ebf5">Repo Publisher</text><rect x="230" y="100" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="100" width="310" height="20" rx="6" fill="#2dd4bf"/><text x="682" y="116" font-size="15" font-weight="bold" fill="#2dd4bf">70.4</text>
+<text x="24" y="160" font-size="15" fill="#e5ebf5">Research Sweep</text><rect x="230" y="144" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="144" width="270" height="20" rx="6" fill="#2dd4bf"/><text x="682" y="160" font-size="15" font-weight="bold" fill="#2dd4bf">61.3</text>
+<text x="24" y="204" font-size="15" fill="#e5ebf5">Invoice Parser</text><rect x="230" y="188" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="188" width="335" height="20" rx="6" fill="#2dd4bf"/><text x="682" y="204" font-size="15" font-weight="bold" fill="#2dd4bf">76.2</text>
+<text x="24" y="248" font-size="15" fill="#e5ebf5">Deploy Watcher</text><rect x="230" y="232" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="232" width="320" height="20" rx="6" fill="#2dd4bf"/><text x="682" y="248" font-size="15" font-weight="bold" fill="#2dd4bf">72.8</text>
+<text x="24" y="292" font-size="15" fill="#e5ebf5">Data Janitor</text><rect x="230" y="276" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="276" width="257" height="20" rx="6" fill="#2dd4bf"/><text x="682" y="292" font-size="15" font-weight="bold" fill="#2dd4bf">58.5</text>
+</svg>
